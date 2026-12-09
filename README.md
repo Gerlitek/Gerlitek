@@ -29,6 +29,8 @@ repository, or walk through the code on a call. Just ask.**
 - **[AI Radar](https://ai.gerlitek.fi):** a curated daily view of AI news, research and releases (FI/EN). An hourly
   pipeline collects RSS and API sources, filters by keywords, removes duplicates and scores the items. PHP and MySQL.
   Code is private; happy to go through it on request.
+- **[Harrastukset](https://harrastukset.gerlitek.fi):** hobbies for children and adults in one place, city by city.
+  Pick an age, see what's on, and plan the week. Built so that new cities can be added.
 - **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** puts Wilma exams and teachers' messages into
   iCloud calendars with reminders. Messages are interpreted by a local LLM (Ollama), so nothing leaves the machine;
   read-only towards Wilma. Unofficial, in Finnish.
@@ -52,6 +54,8 @@ koodin läpi näytön jaolla. Kysy vain.**
   Lambdalla ja DynamoDB:llä; AWS-julkaisu (Terraform, CDK) työn alla.
 - **[AI Radar](https://ai.gerlitek.fi):** päivittäinen näkymä tekoälyuutisiin. Tunneittain ajettava putki kerää,
   suodattaa ja pisteyttää lähteet.
+- **[Harrastukset](https://harrastukset.gerlitek.fi):** lasten ja aikuisten harrastukset yhdessä paikassa, kaupunki
+  kerrallaan. Uusia kaupunkeja voi lisätä.
 - **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** Wilman viestit ja tapahtumat kalenteriin
   paikallisen kielimallin avulla; mikään ei lähde koneelta.
 - **[photo-tidy](https://github.com/Gerlitek/photo-tidy):** kuvien suunnan korjaus paikallisella näkömallilla.
