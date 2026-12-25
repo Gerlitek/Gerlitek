@@ -27,8 +27,9 @@ repository, or walk through the code on a call. Just ask.**
   - **Serverless by design:** Lambda Function URL behind CloudFront (OAC), no fixed-cost resources, daily request caps.
   - **Two IaC tools, clear split:** Terraform for the account baseline (budget, GitHub OIDC role), CDK in TypeScript for the app.
 - **[AI Radar](https://ai.gerlitek.fi):** a curated daily view of AI news, research and releases (FI/EN). An hourly
-  pipeline collects RSS and API sources, filters by keywords, removes duplicates and scores the items. PHP and MySQL.
-  Code is private; happy to go through it on request.
+  pipeline collects RSS and API sources, filters by keywords, removes duplicates and scores the items. Research papers
+  are ranked by community upvotes, and the ones shown get a short Finnish introduction written with the Claude API.
+  PHP and MySQL. Code is private; happy to go through it on request.
 - **[Harrastukset](https://harrastukset.gerlitek.fi):** hobbies for children and adults in one place, city by city.
   Pick an age, see what's on, and plan the week. Built so that new cities can be added.
 - **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** puts Wilma exams and teachers' messages into
@@ -53,7 +54,7 @@ koodin läpi näytön jaolla. Kysy vain.**
 - **[Kimallus](https://kimallus.gerlitek.fi):** selainpeli TypeScriptillä, Canvas 2D:llä ja Reactilla. Pistepalvelu
   Lambdalla ja DynamoDB:llä; AWS-julkaisu (Terraform, CDK) työn alla.
 - **[AI Radar](https://ai.gerlitek.fi):** päivittäinen näkymä tekoälyuutisiin. Tunneittain ajettava putki kerää,
-  suodattaa ja pisteyttää lähteet.
+  suodattaa ja pisteyttää lähteet. Tutkimusartikkelien esittelyt käännetään suomeksi Clauden API:lla.
 - **[Harrastukset](https://harrastukset.gerlitek.fi):** lasten ja aikuisten harrastukset yhdessä paikassa, kaupunki
   kerrallaan. Uusia kaupunkeja voi lisätä.
 - **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** Wilman viestit ja tapahtumat kalenteriin
