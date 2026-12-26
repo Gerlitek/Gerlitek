@@ -68,5 +68,3 @@ Olen Piret. Teen arjen ongelmista toimivia palveluja ja vien ne itse ideasta jul
 - **Verkkopalvelut:** teen sivustoja, joista löytää nopeasti olennaisen, oli kyse tekoälyuutisista, harrastuksista tai kodin varaston sisällöstä.
 - **Automaatio:** siirrän toistuvat työt koneelle. Esimerkiksi tekoäly lukee pitkät viestit, poimii niistä olennaisen ja vie tapahtumat kalenteriin.
 - **Tekoäly:** käytän sitä sekä kehitystyössä että osana palveluja. Yksityiset viestit ja kuvat tulkitsee paikallinen tekoäly (Ollama), joka toimii omalla koneella ilman nettiyhteyttä.
-
-Kerron mielelläni lisää, myös ilman teknistä sanastoa.
