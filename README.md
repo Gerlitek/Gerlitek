@@ -28,7 +28,7 @@ Python with local AI models (Ollama): messages and photos are interpreted on you
 ## Websites for everyday use
 
 Live and free to use, built with PHP and JavaScript. Curious how they work inside?
-[Ask me for a walkthrough of the code](https://gerlitek.fi).
+Ask me for a walkthrough of the code.
 
 - **[AI Radar](https://ai.gerlitek.fi)**<br>
   An hourly pipeline collects, deduplicates and scores AI news. Claude writes short Finnish introductions to new research.
