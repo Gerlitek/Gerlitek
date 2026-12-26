@@ -1,62 +1,61 @@
 # Hi / Moi
 
-<img src="./assets/gerlitek-mark-tight.png" alt="Gerlitek logo" width="20" height="20">&nbsp;*In Finnish below. Suomeksi alempana.*
+<img src="./assets/gerlitek-mark-tight.png" alt="Gerlitek logo" width="20" height="20">&nbsp;I'm Piret. I take small, real problems and build
+tools that people actually use, with AI along the way. Privacy and predictable costs are designed in from the start.
 
-I like to start from a small, real problem, prototype it quickly with AI, test it on real data, and keep only what
-turns out to be useful. Privacy and "does it actually work?" come first.
+*Suomeksi: teen arjen ongelmista toimivia työkaluja: pilvipalveluja, automaatiota ja verkkosivuja.*
 
-Most of my repositories are private. **I can send you a private link to a case study, give read access to a
-repository, or walk through the code on a call. Just ask.**
+## Cloud services
 
-## Selected work
+Two browser games, two clouds. The infrastructure is code, and GitHub Actions deploys the apps with OIDC, so no cloud keys are stored.
 
-- **[Ylläri-Zombit](https://github.com/Gerlitek/zombiet-peli):** a browser game on Azure, live at
-  [zombit.gerlitek.fi](https://zombit.gerlitek.fi) (in Finnish, on a computer). Phaser 4 and TypeScript, the whole Azure side in Bicep.
-  - **Cost guards:** budget, anomaly alert and Azure Policy rules that block expensive resources; the API stops itself at a daily cap.
-  - **No secrets:** Python API on Functions Flex Consumption with a managed identity, storage keys disabled. GitHub Actions
-    signs in with OIDC, is scoped to one resource group, and every deploy waits for approval.
-  - **Data in layers:** raw JSON events (30 days) → nightly curated Parquet with versioned cleaning rules → a
-    [stats page](https://zombit.gerlitek.fi/tilastot/) from one summary file.
-  - **Debugging:** hanging requests traced to Flex's default concurrency.
-- **[Kimallus](https://github.com/Gerlitek/kimallus-peli):** a calm, picture-first browser game, live at
-  [kimallus.gerlitek.fi](https://kimallus.gerlitek.fi) (in Finnish). AWS deployment in progress.
-  - **Front:** TypeScript and Canvas 2D with vector art drawn in code; React for the stats page and a lazily loaded
-    leaderboard island fed by `useSyncExternalStore`.
-  - **Score API:** Lambda and DynamoDB, built and tested locally. Conditional writes keep each session's best, a sparse
-    GSI serves the top ten with one Query, and names are word-list indexes, never free text.
-  - **Serverless by design:** Lambda Function URL behind CloudFront (OAC), no fixed-cost resources, daily request caps.
-  - **Two IaC tools, clear split:** Terraform for the account baseline (budget, GitHub OIDC role), CDK in TypeScript for the app.
-- **[AI Radar](https://ai.gerlitek.fi):** a curated daily view of AI news, research and releases (FI/EN). An hourly
-  pipeline collects RSS and API sources, filters by keywords, removes duplicates and scores the items. Research papers
-  are ranked by community upvotes, and the ones shown get a short Finnish introduction written with the Claude API.
-  PHP and MySQL. Code is private; happy to go through it on request.
-- **[Harrastukset](https://harrastukset.gerlitek.fi):** hobbies for children and adults in one place, city by city.
-  Pick an age, see what's on, and plan the week. Built so that new cities can be added.
-- **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** puts Wilma exams and teachers' messages into
-  iCloud calendars with reminders, and prints each child's weekly timetable as a colouring page. Messages are
-  interpreted by a local LLM (Ollama), so nothing leaves the machine; read-only towards Wilma. Unofficial, in Finnish.
-- **[photo-tidy](https://github.com/Gerlitek/photo-tidy):** photo orientation with a local vision model and UTF-8 EXIF captions.
+- **Ylläri-Zombit** on **Azure** · [play](https://zombit.gerlitek.fi) · [code](https://github.com/Gerlitek/zombiet-peli)<br>
+  Bicep, Azure Policy, Python on Functions, managed identities. Raw events become Parquet and a
+  [stats page](https://zombit.gerlitek.fi/tilastot/) every night. Over its daily cap, the API stops itself.
+- **Kimallus** on **AWS** · [play](https://kimallus.gerlitek.fi) · [code](https://github.com/Gerlitek/kimallus-peli)<br>
+  Terraform for the account, CDK for the app. CloudFront, WAF, Lambda and DynamoDB, with least-privilege deploys
+  and an automatic kill switch. TypeScript, Canvas and React in front.
 
----
+## Scripts and scheduled jobs
 
-## Suomeksi
+Python with local AI models (Ollama): messages and photos are interpreted on your own machine.
 
-Aloitan pienestä, oikeasta ongelmasta, teen nopean prototyypin tekoälyn kanssa, testaan sen oikealla datalla ja jätän
-jäljelle vain sen, mikä osoittautuu hyödylliseksi. Yksityisyys ja se, että asia oikeasti toimii, tulevat ensin.
+- **Wilmaton Wilma** · [code](https://github.com/Gerlitek/wilmaton-wilma)<br>
+  A daily job that turns school messages and exams into calendar events. Safe to re-run, read-only towards the school system.
+- **photo-tidy** · [code](https://github.com/Gerlitek/photo-tidy)<br>
+  Turns photos upright with a vision model and writes captions into the files. When unsure, it leaves the photo alone.
 
-Useimmat reponi ovat yksityisiä. **Voin lähettää yksityisen linkin case studyyn, antaa lukuoikeuden repoon tai käydä
-koodin läpi näytön jaolla. Kysy vain.**
+## Websites for everyday use
 
-### Valitut työt
+Live and free to use, built with PHP and JavaScript. Curious how they work inside?
+[Ask me for a walkthrough of the code](https://gerlitek.fi).
 
-- **[Ylläri-Zombit](https://zombit.gerlitek.fi):** selainpeli Azuressa, koko pilvipuoli koodina (Bicep). Kulusuojat,
-  salasanaton kirjautuminen (OIDC, hallittu identiteetti) ja data kahdessa kerroksessa yöajoineen.
-- **[Kimallus](https://kimallus.gerlitek.fi):** selainpeli TypeScriptillä, Canvas 2D:llä ja Reactilla. Pistepalvelu
-  Lambdalla ja DynamoDB:llä; AWS-julkaisu (Terraform, CDK) työn alla.
-- **[AI Radar](https://ai.gerlitek.fi):** päivittäinen näkymä tekoälyuutisiin. Tunneittain ajettava putki kerää,
-  suodattaa ja pisteyttää lähteet. Tutkimusartikkelien esittelyt käännetään suomeksi Clauden API:lla.
-- **[Harrastukset](https://harrastukset.gerlitek.fi):** lasten ja aikuisten harrastukset yhdessä paikassa, kaupunki
-  kerrallaan. Uusia kaupunkeja voi lisätä.
-- **[wilmaton-wilma](https://github.com/Gerlitek/wilmaton-wilma):** Wilman viestit ja tapahtumat kalenteriin
-  paikallisen kielimallin avulla; mikään ei lähde koneelta. Tulostaa myös lasten lukujärjestykset väritettäviksi.
-- **[photo-tidy](https://github.com/Gerlitek/photo-tidy):** kuvien suunnan korjaus paikallisella näkömallilla.
+- **[AI Radar](https://ai.gerlitek.fi)**<br>
+  An hourly pipeline collects, deduplicates and scores AI news. Claude writes short Finnish introductions to new research.
+- **[Harrastukset](https://harrastukset.gerlitek.fi)**<br>
+  Local hobbies from many organisers in one weekly view. One adapter per source platform, new cities added by configuration.
+- **[Kaappi](https://kaappi.gerlitek.fi)**<br>
+  Clothes and sports gear by size. End-to-end encrypted in the browser, works offline and syncs between phones. By invitation.
+
+## From problem to result
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 340, "nodeSpacing": 16, "rankSpacing": 40}}}%%
+flowchart LR
+    P1["🧟 Zombies with a surprise inside"] --> Z(["Ylläri-Zombit"]) --> R1["Playable online, on Azure"]
+    P2["✨ A game that needs no words"] --> K(["Kimallus"]) --> R2["Told in pictures, on AWS"]
+    P3["🎒 School messages pile up"] --> W(["Wilmaton Wilma"]) --> R3["Exams and events in the calendar"]
+    P4["📷 Photos lie on their side"] --> T(["photo-tidy"]) --> R4["Upright photos with captions"]
+    P5["📰 Too much AI news to follow"] --> A(["AI Radar"]) --> R5["What matters today, on one page"]
+    P6["⚽ Hobbies scattered across websites"] --> H(["Harrastukset"]) --> R6["Your whole week in one view"]
+    P7["🧥 Do we already own this size?"] --> C(["Kaappi"]) --> R7["The answer on your phone"]
+
+    classDef cloud fill:#1f6feb,stroke:#1f6feb,color:#ffffff
+    classDef script fill:#1a7f37,stroke:#1a7f37,color:#ffffff
+    classDef site fill:#a8328a,stroke:#a8328a,color:#ffffff
+    class Z,K cloud
+    class W,T script
+    class A,H,C site
+```
+
+🔵 Cloud services · 🟢 Scripts and scheduled jobs · 🟣 Websites
