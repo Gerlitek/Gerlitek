@@ -62,7 +62,7 @@ flowchart LR
 
 ## Suomeksi
 
-Olen Piret, ohjelmistokehittäjä. Teen arjen ongelmista toimivia palveluja ja vien ne itse ideasta julkaisuun ja ylläpitoon.
+Olen Piret. Teen arjen ongelmista toimivia palveluja ja vien ne itse ideasta julkaisuun ja ylläpitoon.
 
 - **Pilvipalvelut:** rakennan palveluja Microsoftin ja Amazonin pilveen (Azure ja AWS). Julkaisu on automatisoitu, ja kulut pysyvät hallinnassa.
 - **Verkkopalvelut:** teen sivustoja, joista löytää nopeasti olennaisen, oli kyse tekoälyuutisista, harrastuksista tai kaapin sisällöstä.
