@@ -44,7 +44,7 @@ Ask me for a walkthrough of the code.
 flowchart LR
     P1["🧟 Zombies with a surprise inside"] --> Z(["Ylläri-Zombit"]) --> R1["Playable online, on Azure"]
     P2["✨ A game that needs no words"] --> K(["Kimallus"]) --> R2["Told in pictures, on AWS"]
-    P5["📰 Too much AI news to follow"] --> A(["AI Radar"]) --> R5["What matters today, on one page"]
+    P5["📰 Lots of AI news to follow"] --> A(["AI Radar"]) --> R5["What matters today, on one page"]
     P6["⚽ Hobbies scattered across websites"] --> H(["Harrastukset"]) --> R6["Your week, in your own calendar"]
     P7["🧥 Do we already own this size?"] --> C(["Kaappi"]) --> R7["The answer on your phone"]
     P3["🎒 School messages pile up"] --> W(["Wilmaton Wilma"]) --> R3["Exams and events in the calendar"]
