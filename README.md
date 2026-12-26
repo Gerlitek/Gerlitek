@@ -3,7 +3,7 @@
 <img src="./assets/gerlitek-mark-tight.png" alt="Gerlitek logo" width="20" height="20">&nbsp;I'm Piret. I take small, real problems and build
 tools that people actually use, with AI along the way. Privacy and predictable costs are designed in from the start.
 
-*Suomeksi: teen arjen ongelmista toimivia työkaluja: pilvipalveluja, automaatiota ja verkkosivuja.*
+*[Suomeksi alla](#suomeksi).*
 
 ## Cloud services
 
@@ -33,9 +33,9 @@ Ask me for a walkthrough of the code.
 - **[AI Radar](https://ai.gerlitek.fi)**<br>
   An hourly pipeline collects, deduplicates and scores AI news. Claude writes short Finnish introductions to new research.
 - **[Harrastukset](https://harrastukset.gerlitek.fi)**<br>
-  Local hobbies from many organisers in one weekly view. One adapter per source platform, new cities added by configuration.
+  Local hobbies from many organisers in one place. Add your picks to your calendar, or subscribe to a team's games and they stay up to date.
 - **[Kaappi](https://kaappi.gerlitek.fi)**<br>
-  Clothes and sports gear by size. End-to-end encrypted in the browser, works offline and syncs between phones. By invitation.
+  Clothes and sports gear by size. End-to-end encrypted in the browser, works offline and syncs between phones. Ask for an invite on the site.
 
 ## From problem to result
 
@@ -44,11 +44,11 @@ Ask me for a walkthrough of the code.
 flowchart LR
     P1["🧟 Zombies with a surprise inside"] --> Z(["Ylläri-Zombit"]) --> R1["Playable online, on Azure"]
     P2["✨ A game that needs no words"] --> K(["Kimallus"]) --> R2["Told in pictures, on AWS"]
+    P5["📰 Too much AI news to follow"] --> A(["AI Radar"]) --> R5["What matters today, on one page"]
+    P6["⚽ Hobbies scattered across websites"] --> H(["Harrastukset"]) --> R6["Your week, in your own calendar"]
+    P7["🧥 Do we already own this size?"] --> C(["Kaappi"]) --> R7["The answer on your phone"]
     P3["🎒 School messages pile up"] --> W(["Wilmaton Wilma"]) --> R3["Exams and events in the calendar"]
     P4["📷 Photos lie on their side"] --> T(["photo-tidy"]) --> R4["Upright photos with captions"]
-    P5["📰 Too much AI news to follow"] --> A(["AI Radar"]) --> R5["What matters today, on one page"]
-    P6["⚽ Hobbies scattered across websites"] --> H(["Harrastukset"]) --> R6["Your whole week in one view"]
-    P7["🧥 Do we already own this size?"] --> C(["Kaappi"]) --> R7["The answer on your phone"]
 
     classDef cloud fill:#1f6feb,stroke:#1f6feb,color:#ffffff
     classDef script fill:#1a7f37,stroke:#1a7f37,color:#ffffff
@@ -58,4 +58,15 @@ flowchart LR
     class A,H,C site
 ```
 
-🔵 Cloud services · 🟢 Scripts and scheduled jobs · 🟣 Websites
+🔵 Cloud services · 🟣 Websites · 🟢 Scripts and scheduled jobs
+
+## Suomeksi
+
+Olen Piret, ohjelmistokehittäjä. Teen arjen ongelmista toimivia palveluja ja vien ne itse ideasta julkaisuun ja ylläpitoon.
+
+- **Pilvipalvelut:** rakennan palveluja Microsoftin ja Amazonin pilveen (Azure ja AWS). Julkaisu on automatisoitu, ja kulut pysyvät hallinnassa.
+- **Verkkopalvelut:** teen sivustoja, joista löytää nopeasti olennaisen, oli kyse tekoälyuutisista, harrastuksista tai kaapin sisällöstä.
+- **Automaatio:** siirrän toistuvat työt koneelle. Esimerkiksi viesteissä kerrotut päivät menevät kalenteriin itsestään.
+- **Tekoäly:** käytän sitä sekä kehitystyössä että osana palveluja. Yksityiset viestit ja kuvat käsitellään omalla koneella, eikä niitä lähetetä pilveen.
+
+Kerron mielelläni lisää, myös ilman teknistä sanastoa.
