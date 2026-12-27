@@ -1,7 +1,7 @@
 # Hi / Moi
 
-<img src="./assets/gerlitek-mark-tight.png" alt="Gerlitek logo" width="20" height="20">&nbsp;I'm Piret. I take small, real problems and build
-tools that people actually use, with AI along the way. Privacy and predictable costs are designed in from the start.
+<img src="./assets/gerlitek-mark-tight.png" alt="Gerlitek logo" width="20" height="20">&nbsp;I'm Piret. Here are some things I've built lately,
+with AI along the way. Privacy and predictable costs are designed in from the start.
 
 *[Suomeksi alla](#suomeksi).*
 
@@ -62,9 +62,27 @@ flowchart LR
 
 ## Suomeksi
 
-Nimeni on Piret. Teen arjen ongelmista toimivia palveluja ja vien ne itse ideasta julkaisuun ja ylläpitoon.
+Olen Piret. Näitä olen tehnyt viime aikoina.
 
-- **Pilvipalvelut:** rakennan palveluja Microsoftin ja Amazonin pilveen (Azure ja AWS). Julkaisu on automatisoitu, ja kulut pysyvät hallinnassa.
-- **Verkkopalvelut:** teen sivustoja, joista löytää nopeasti olennaisen, oli kyse tekoälyuutisista, harrastuksista tai kodin varaston sisällöstä.
-- **Automaatio:** siirrän toistuvat työt koneelle. Esimerkiksi kun viestissä on monta huomioitavaa asiaa, tekoäly jäsentää ne ja vie tapahtumat kalenteriin.
-- **Tekoäly:** käytän sitä sekä kehitystyössä että osana palveluja. Yksityistä dataa, kuten viestejä ja kuvia, ei käsitellä pilvessä vaan lokaalisti omalla koneella (Ollama).
+**Pelaa**
+
+- **[Ylläri-Zombit](https://zombit.gerlitek.fi)** · [koodi](https://github.com/Gerlitek/zombiet-peli)<br>
+  Selainpeli Azuressa. Rajapinta pysäyttää itsensä, jos päivän käyttöraja ylittyy.
+- **[Kimallus](https://kimallus.gerlitek.fi)** · [koodi](https://github.com/Gerlitek/kimallus-peli)<br>
+  Selainpeli AWS:ssä. Tarina kerrotaan kuvilla, joten lukea ei tarvitse.
+
+**Käytä**
+
+- **[AI Radar](https://ai.gerlitek.fi)**<br>
+  Tekoälyuutiset yhdellä sivulla, päivittyy tunnin välein. Uusista tutkimuksista on lyhyt esittely suomeksi.
+- **[Harrastukset](https://harrastukset.gerlitek.fi)**<br>
+  Eri järjestäjien harrastukset samassa paikassa. Omat valinnat ja joukkueen pelit saa kalenteriin.
+- **[Kaappi](https://kaappi.gerlitek.fi)**<br>
+  Kertoo kaupassa, mitä vaatteita ja urheiluvarusteita kotona jo on ja missä koossa. Tiedot salataan selaimessa. Kutsun saa pyytämällä.
+
+**Asenna omalle koneelle**
+
+- **[Wilmaton Wilma](https://github.com/Gerlitek/wilmaton-wilma)**<br>
+  Vie kokeet ja koulun viesteissä mainitut päivät kalenteriin. Viestit tulkitsee paikallinen tekoäly.
+- **[photo-tidy](https://github.com/Gerlitek/photo-tidy)**<br>
+  Kääntää kyljellään olevat kuvat pystyyn. Jos suunta on epäselvä, kuva jää ennalleen.
